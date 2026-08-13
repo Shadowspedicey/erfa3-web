@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Privacy Policy — Erfa3</title>
+	<link rel="icon" type="image/png" href="./public/icon.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800&display=swap" rel="stylesheet">
+	<style>
+		:root {
+			--primary: #D8A01B;
+			--primary-container: #514100;
+			--on-primary: #382c00;
+			--on-primary-container: #ffdf9e;
+
+			--surface: #16130b;
+			--surface-dim: #16130b;
+			--surface-bright: #3d392f;
+			--surface-container: #26221a;
+			--surface-container-lowest: #110e07;
+			--surface-container-low: #1f1b13;
+			--surface-container-high: #312c21;
+			--surface-container-highest: #3c372b;
+
+			--on-surface: #e8e2d4;
+			--on-surface-variant: #ccc5b4;
+			--outline: #969080;
+			--outline-variant: #4a4639;
+
+			--secondary: #d4c4a1;
+			--on-secondary: #393016;
+			--secondary-container: #50462b;
+			--on-secondary-container: #f1e0bd;
+
+			--info-blue: #699ed3;
+			--info-blue-container: #002952;
+			--on-info-blue-container: #b8d9f9;
+
+			--success-green: #69d37b;
+			--success-green-container: #00520e;
+			--on-success-green-container: #b8f9c3;
+
+			--warning-carnelian: #d38369;
+			--warning-carnelian-container: #521400;
+			--on-warning-carnelian-container: #f9c8b8;
+		}
+
+		* {
+			box-sizing: border-box;
+		}
+
+		body {
+			margin: 0;
+			background-color: var(--surface);
+			color: var(--on-surface);
+			font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+			font-feature-settings: "cv11", "ss01";
+			line-height: 1.65;
+			-webkit-font-smoothing: antialiased;
+			-moz-osx-font-smoothing: grayscale;
+		}
+
+		.bg-noise {
+			position: fixed;
+			inset: 0;
+			pointer-events: none;
+			background:
+				radial-gradient(1200px 600px at 15% -10%, rgba(216, 160, 27, 0.08), transparent 60%),
+				radial-gradient(900px 500px at 100% 0%, rgba(216, 160, 27, 0.05), transparent 60%);
+			z-index: 0;
+		}
+
+		header.hero {
+			position: relative;
+			z-index: 1;
+			border-bottom: 1px solid var(--outline-variant);
+			background-color: var(--surface-container-lowest);
+			padding: 72px 24px 48px;
+		}
+
+		.wrap {
+			max-width: 760px;
+			margin: 0 auto;
+			padding: 0 24px;
+			position: relative;
+			z-index: 1;
+		}
+
+		.hero .wrap {
+			padding: 0;
+		}
+
+		.hero-row {
+			display: flex;
+			align-items: stretch;
+			gap: 24px;
+		}
+
+		.logo {
+			display: block;
+			height: auto;
+			width: auto;
+			max-width: 250px;
+			align-self: stretch;
+			flex-shrink: 0;
+			object-fit: contain;
+		}
+
+		.hero-text {
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			min-width: 0;
+		}
+
+		.eyebrow {
+			display: inline-flex;
+			align-items: center;
+			gap: 8px;
+			color: var(--primary);
+			font-size: 13px;
+			font-weight: 600;
+			letter-spacing: 0.04em;
+			text-transform: uppercase;
+			margin-bottom: 18px;
+		}
+
+		.eyebrow .dot {
+			width: 6px;
+			height: 6px;
+			border-radius: 9999px;
+			background-color: var(--primary);
+		}
+
+		h1 {
+			font-size: 40px;
+			font-weight: 700;
+			color: var(--on-surface);
+			margin: 0 0 14px;
+			letter-spacing: -0.025em;
+			line-height: 1.1;
+		}
+
+		.subtitle {
+			color: var(--on-surface-variant);
+			font-size: 17px;
+			font-weight: 400;
+			margin: 0 0 4px;
+			max-width: 46ch;
+		}
+
+		.meta-row {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 10px;
+			margin-top: 22px;
+		}
+
+		.meta-chip {
+			background-color: var(--surface-container);
+			border: 1px solid var(--outline-variant);
+			color: var(--on-surface-variant);
+			font-size: 13px;
+			padding: 8px 14px;
+			border-radius: 8px;
+		}
+
+		main {
+			position: relative;
+			z-index: 1;
+			padding: 48px 0 96px;
+		}
+
+		.intro-card {
+			background-color: var(--surface-container-low);
+			border: 1px solid var(--outline-variant);
+			border-radius: 20px;
+			padding: 26px 28px;
+			margin-bottom: 36px;
+			color: var(--on-surface-variant);
+			font-size: 15px;
+		}
+
+		.intro-card strong {
+			color: var(--on-surface);
+		}
+
+		nav.toc {
+			background-color: var(--surface-container);
+			border: 1px solid var(--outline-variant);
+			border-radius: 20px;
+			padding: 24px 28px;
+			margin-bottom: 48px;
+		}
+
+		nav.toc h2 {
+			font-size: 12px;
+			text-transform: uppercase;
+			letter-spacing: 0.08em;
+			color: var(--secondary);
+			margin: 0 0 16px;
+			font-weight: 600;
+		}
+
+		nav.toc ol {
+			columns: 2;
+			-webkit-columns: 2;
+			margin: 0;
+			padding-left: 20px;
+			color: var(--on-surface-variant);
+			font-size: 14px;
+		}
+
+		nav.toc li {
+			margin-bottom: 9px;
+		}
+
+		nav.toc a {
+			display: inline-block;
+			color: var(--on-surface-variant);
+			text-decoration: none;
+			border-bottom: 1px dashed var(--outline);
+			padding: 4px 2px;
+			min-height: 24px;
+			transition: color 0.15s ease, border-color 0.15s ease;
+		}
+
+		nav.toc a:hover {
+			color: var(--primary);
+			border-bottom-color: var(--primary);
+		}
+
+		section.policy-section {
+			padding: 40px 0;
+			border-bottom: 1px solid var(--outline-variant);
+		}
+
+		section.policy-section:last-of-type {
+			border-bottom: none;
+		}
+
+		.section-num {
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			width: 32px;
+			height: 32px;
+			border-radius: 10px;
+			background-color: var(--primary-container);
+			color: var(--on-primary-container);
+			font-weight: 700;
+			font-size: 13px;
+			margin-right: 14px;
+			flex-shrink: 0;
+		}
+
+		h2 {
+			display: flex;
+			align-items: center;
+			font-size: 21px;
+			font-weight: 600;
+			color: var(--on-surface);
+			margin: 0 0 18px;
+			letter-spacing: -0.01em;
+			scroll-margin-top: 24px;
+		}
+
+		h3 {
+			font-size: 15px;
+			font-weight: 600;
+			color: var(--secondary);
+			margin: 26px 0 10px;
+			letter-spacing: -0.005em;
+		}
+
+		p {
+			color: var(--on-surface-variant);
+			margin: 0 0 14px;
+			font-size: 15px;
+		}
+
+		ul,
+		ol.plain {
+			margin: 0 0 14px;
+			padding-left: 22px;
+			color: var(--on-surface-variant);
+			font-size: 15px;
+		}
+
+		li {
+			margin-bottom: 8px;
+		}
+
+		strong {
+			color: var(--on-surface);
+			font-weight: 600;
+		}
+
+		a.inline-link {
+			color: var(--primary);
+			text-decoration: none;
+			border-bottom: 1px solid rgba(216, 160, 27, 0.4);
+			transition: border-color 0.15s ease;
+		}
+
+		a.inline-link:hover {
+			border-bottom-color: var(--primary);
+		}
+
+		a:focus-visible,
+		.back-to-top:focus-visible {
+			outline: 2px solid var(--primary);
+			outline-offset: 3px;
+			border-radius: 4px;
+		}
+
+		.skip-link {
+			position: absolute;
+			top: -100px;
+			left: 16px;
+			z-index: 10;
+			background-color: var(--primary);
+			color: var(--on-primary);
+			font-weight: 700;
+			font-size: 14px;
+			padding: 10px 18px;
+			border-radius: 8px;
+			text-decoration: none;
+			transition: top 0.15s ease;
+		}
+
+		.skip-link:focus {
+			top: 16px;
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			.skip-link {
+				transition: none;
+			}
+		}
+
+		.table-scroll {
+			overflow-x: auto;
+			margin: 18px 0;
+			border-radius: 14px;
+			border: 1px solid var(--outline-variant);
+			-webkit-overflow-scrolling: touch;
+		}
+
+		table {
+			width: 100%;
+			min-width: 480px;
+			border-collapse: collapse;
+			font-size: 14px;
+			margin: 0;
+		}
+
+		th,
+		td {
+			text-align: left;
+			padding: 13px 16px;
+			border-bottom: 1px solid var(--outline-variant);
+			vertical-align: top;
+		}
+
+		th {
+			background-color: var(--surface-container-high);
+			color: var(--on-surface);
+			font-weight: 600;
+			font-size: 12px;
+			text-transform: uppercase;
+			letter-spacing: 0.05em;
+		}
+
+		td {
+			color: var(--on-surface-variant);
+		}
+
+		tr:last-child td {
+			border-bottom: none;
+		}
+
+		.pill {
+			display: inline-block;
+			padding: 4px 11px;
+			border-radius: 9999px;
+			font-size: 12px;
+			font-weight: 600;
+		}
+
+		.pill-local {
+			background-color: var(--success-green-container);
+			color: var(--on-success-green-container);
+		}
+
+		.pill-analytics {
+			background-color: var(--info-blue-container);
+			color: var(--on-info-blue-container);
+		}
+
+		.pill-never {
+			background-color: var(--surface-container-highest);
+			color: var(--on-surface-variant);
+		}
+
+		.callout {
+			display: flex;
+			gap: 14px;
+			background-color: var(--surface-container-low);
+			border: 1px solid var(--outline-variant);
+			border-left: 3px solid var(--primary);
+			border-radius: 14px;
+			padding: 18px 20px;
+			margin: 20px 0;
+		}
+
+		.callout.warn {
+			border-left-color: var(--warning-carnelian);
+		}
+
+		.callout.info {
+			border-left-color: var(--info-blue);
+		}
+
+		.callout.success {
+			border-left-color: var(--success-green);
+		}
+
+		.callout p {
+			margin: 0;
+			color: var(--on-surface-variant);
+			font-size: 14.5px;
+		}
+
+		.callout p strong {
+			color: var(--on-surface);
+		}
+
+		.icon {
+			flex-shrink: 0;
+			width: 20px;
+			height: 20px;
+			margin-top: 2px;
+			color: var(--primary);
+		}
+
+		.callout.warn .icon {
+			color: var(--warning-carnelian);
+		}
+
+		.callout.info .icon {
+			color: var(--info-blue);
+		}
+
+		.callout.success .icon {
+			color: var(--success-green);
+		}
+
+		.contact-card {
+			background-color: var(--surface-container);
+			border: 1px solid var(--outline-variant);
+			border-radius: 20px;
+			padding: 32px;
+			margin-top: 16px;
+			text-align: center;
+		}
+
+		.contact-card p {
+			margin-bottom: 6px;
+		}
+
+		.contact-email {
+			display: inline-block;
+			margin-top: 12px;
+			font-size: 16px;
+			font-weight: 600;
+			color: var(--primary);
+			text-decoration: none;
+			padding: 11px 24px;
+			border: 1px solid var(--primary);
+			border-radius: 9999px;
+			transition: background-color 0.15s ease;
+		}
+
+		.contact-email:hover {
+			background-color: var(--primary-container);
+		}
+
+		footer {
+			border-top: 1px solid var(--outline-variant);
+			background-color: var(--surface-container-lowest);
+			padding: 28px 24px;
+			text-align: center;
+			color: var(--outline);
+			font-size: 13px;
+			position: relative;
+			z-index: 1;
+		}
+
+		.back-to-top {
+			display: inline-block;
+			margin-top: 10px;
+			color: var(--secondary);
+			text-decoration: none;
+			font-size: 13px;
+			padding: 10px 14px;
+		}
+
+		@media (max-width: 640px) {
+			h1 {
+				font-size: 28px;
+			}
+
+			.hero-row {
+				flex-direction: column;
+				align-items: flex-start;
+				gap: 16px;
+			}
+
+			.logo {
+				display: none;
+				height: 40px;
+				width: auto;
+			}
+
+			header.hero {
+				padding: 40px 20px 32px;
+			}
+
+			nav.toc ol {
+				columns: 1;
+			}
+
+			.section-num {
+				width: 28px;
+				height: 28px;
+				font-size: 12px;
+			}
+
+			h2 {
+				font-size: 19px;
+			}
+		}
+	</style>
+</head>
+
+<body>
+
+	<a class="skip-link" href="#main-content">Skip to content</a>
+
+	<div class="bg-noise"></div>
+
+	<header class="hero">
+		<div class="wrap hero-row">
+			<img class="logo" src="./public/logo.png" alt="Erfa3">
+			<div class="hero-text">
+				<span class="eyebrow"><span class="dot" aria-hidden="true"></span>Legal</span>
+				<h1>Privacy Policy</h1>
+				<p class="subtitle">How Erfa3 handles your data — plainly, and on your terms.</p>
+			</div>
+		</div>
+	</header>
+
+	<main id="main-content">
+		<div class="wrap">
+
+			<div class="intro-card">
+				<p style="margin-bottom:0;"><strong>The short version:</strong> Erfa3 stores your workout, bodyweight,
+					nutrition, and supplement data <strong>locally on your device</strong>. There is no account, no
+					login, and no
+					cloud sync in this version of the app. We use privacy-focused analytics and crash reporting tools to
+					understand how the app is used and to fix bugs — these do not collect your name, email, or any
+					fitness data
+					you log.</p>
+			</div>
+
+			<nav class="toc" aria-label="Table of contents">
+				<h2>On this page</h2>
+				<ol>
+					<li><a href="#who-we-are">Who we are</a></li>
+					<li><a href="#data-we-store-locally">Data stored on your device</a></li>
+					<li><a href="#data-we-collect">Data we collect (analytics &amp; crash reports)</a></li>
+					<li><a href="#device-permissions">Device permissions</a></li>
+					<li><a href="#how-we-use-data">How we use data</a></li>
+					<li><a href="#data-sharing">Data sharing &amp; third parties</a></li>
+					<li><a href="#data-retention">Data retention &amp; deletion</a></li>
+					<li><a href="#data-security">Data security</a></li>
+					<li><a href="#childrens-privacy">Children's privacy</a></li>
+					<li><a href="#your-rights">Your rights &amp; choices</a></li>
+					<li><a href="#future-changes">Future changes to this app</a></li>
+					<li><a href="#policy-updates">Changes to this policy</a></li>
+					<li><a href="#contact">Contact us</a></li>
+				</ol>
+			</nav>
+
+			<section class="policy-section" id="who-we-are">
+				<h2><span class="section-num" aria-hidden="true">1</span>Who we are</h2>
+				<p>Erfa3 ("we," "our," "the app") is an Egyptian Arabic-first fitness companion app for tracking
+					workouts,
+					bodyweight, nutrition, and supplements. Erfa3 is developed for Android devices, with an iOS codebase
+					maintained in parallel but not yet publicly released.</p>
+				<p>This policy explains what information the app collects, how it's stored, and what control you have
+					over it.
+				</p>
+			</section>
+
+			<section class="policy-section" id="data-we-store-locally">
+				<h2><span class="section-num" aria-hidden="true">2</span>Data stored on your device</h2>
+				<p>Erfa3 is designed to work fully offline. All of the data you enter into the app — your fitness data —
+					is
+					stored <strong>locally on your device</strong> using on-device storage (SQLite database and device
+					file
+					system). It is never uploaded to us or to any server, because in this version of the app
+					<strong>there is no
+						backend, no account system, and no cloud sync.</strong></p>
+
+				<h3>This includes:</h3>
+				<div class="table-scroll">
+					<table>
+						<thead>
+							<tr>
+								<th>Category</th>
+								<th>Examples</th>
+								<th>Storage</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Health profile</td>
+								<td>Age, height, sex, activity level, goal direction (used to calculate suggested
+									targets)</td>
+								<td><span class="pill pill-local">On-device only</span></td>
+							</tr>
+							<tr>
+								<td>Workout data</td>
+								<td>Templates, exercises, live session logs, sets, reps, weight, 1RM values, RIR</td>
+								<td><span class="pill pill-local">On-device only</span></td>
+							</tr>
+							<tr>
+								<td>Session videos</td>
+								<td>Optional per-set videos recorded during live workout sessions</td>
+								<td><span class="pill pill-local">On-device only</span></td>
+							</tr>
+							<tr>
+								<td>Bodyweight &amp; measurements</td>
+								<td>Weigh-ins, target weight, body measurements, progress photos/videos</td>
+								<td><span class="pill pill-local">On-device only</span></td>
+							</tr>
+							<tr>
+								<td>Nutrition data</td>
+								<td>Food entries, calorie/macro logs, water intake, custom targets</td>
+								<td><span class="pill pill-local">On-device only</span></td>
+							</tr>
+							<tr>
+								<td>Supplement data</td>
+								<td>Supplement stack, inventory counts, dosage logs</td>
+								<td><span class="pill pill-local">On-device only</span></td>
+							</tr>
+							<tr>
+								<td>App preferences</td>
+								<td>Language, enabled features, notification settings, reset times</td>
+								<td><span class="pill pill-local">On-device only</span></td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+
+				<div class="callout success">
+					<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<path stroke-linecap="round" stroke-linejoin="round"
+							d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+					</svg>
+					<p><strong>Nobody else can see this data.</strong> We do not have servers that store your health,
+						workout,
+						nutrition, or supplement information. It lives in the app's local storage on your phone and in
+						your device's
+						photo/video gallery for the specific items you choose to attach.</p>
+				</div>
+
+				<h3>Progress photos and videos</h3>
+				<p>If you attach photos or videos to a bodyweight entry, they're saved to a dedicated album in your
+					device's
+					gallery and referenced by the app. Deleting media from either the app or your phone's gallery keeps
+					both in
+					sync. These files are <strong>not backed up to any cloud service</strong> by Erfa3 and are not size-
+					or
+					length-limited by the app.</p>
+
+				<h3>Workout session videos</h3>
+				<p>Per-set videos recorded during live workout sessions are stored differently from progress media: they
+					are
+					deleted automatically when their parent session or set entry is deleted, and all associated media is
+					removed
+					from internal app storage when a session is deleted entirely. They are not saved to your general
+					device
+					gallery.</p>
+			</section>
+
+			<section class="policy-section" id="data-we-collect">
+				<h2><span class="section-num" aria-hidden="true">3</span>Data we collect (analytics &amp; crash reports)</h2>
+				<p>While your fitness data stays on your device, we do use two third-party tools to help us understand
+					app
+					performance and fix bugs:</p>
+
+				<h3>PostHog (product analytics)</h3>
+				<p>We use PostHog to understand general usage patterns — for example, which features are used, how often
+					screens
+					are visited, and basic app interaction events. This helps us improve the app over time.</p>
+				<ul>
+					<li>We configure PostHog to <strong>not collect personally identifiable information</strong> — no
+						name, email,
+						phone number, or account identifiers, since Erfa3 has no accounts.</li>
+					<li>We do not send your logged workouts, bodyweight, nutrition, or supplement values to PostHog.
+					</li>
+					<li>Events are tied to an anonymous, randomly generated device/installation identifier, not to you
+						personally.
+					</li>
+				</ul>
+
+				<h3>Sentry (crash &amp; error reporting)</h3>
+				<p>We use Sentry to automatically capture crash reports and error logs so we can diagnose and fix bugs.
+					Crash
+					reports may include technical details such as device model, OS version, app version, and the state
+					of the app
+					at the time of the error (e.g. which screen or function triggered it).</p>
+				<ul>
+					<li>We take reasonable steps to avoid capturing personal fitness data in error logs, but crash
+						reports can
+						occasionally include fragments of on-screen technical context as part of standard error
+						diagnostics.</li>
+					<li>Sentry reports are used solely for debugging and are not used for advertising or profiling.</li>
+				</ul>
+
+				<div class="callout info">
+					<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<path stroke-linecap="round" stroke-linejoin="round"
+							d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+					</svg>
+					<p>Neither PostHog nor Sentry is used to build an advertising profile of you, and Erfa3 does not
+						sell your
+						data to anyone.</p>
+				</div>
+			</section>
+
+			<section class="policy-section" id="device-permissions">
+				<h2><span class="section-num" aria-hidden="true">4</span>Device permissions</h2>
+				<p>Erfa3 may request the following device permissions. Each is used only for the purpose described, and
+					only
+					when you actively use the related feature.</p>
+				<div class="table-scroll">
+					<table>
+						<thead>
+							<tr>
+								<th>Permission</th>
+								<th>Why we ask</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>Camera</td>
+								<td>To record per-set workout videos and to take progress photos/videos for bodyweight
+									entries, if you
+									choose to.</td>
+							</tr>
+							<tr>
+								<td>Photo/video gallery</td>
+								<td>To let you attach existing photos or videos to a weigh-in entry, and to save/sync
+									progress media to
+									a dedicated album.</td>
+							</tr>
+							<tr>
+								<td>Notifications</td>
+								<td>To send local reminders (e.g. supplement dosage, nutrition logging) generated
+									entirely on your
+									device — Erfa3 does not use a push notification server in v1.</td>
+							</tr>
+							<tr>
+								<td>Storage</td>
+								<td>To read and write app data, exported PDFs, and media files on your device.</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+				<p>You can grant or revoke any of these permissions at any time from your device's system settings.
+					Denying a
+					permission may limit the related feature but won't affect the rest of the app.</p>
+			</section>
+
+			<section class="policy-section" id="how-we-use-data">
+				<h2><span class="section-num" aria-hidden="true">5</span>How we use data</h2>
+				<ul>
+					<li><strong>Locally-stored fitness data</strong> is used exclusively to power the app's features on
+						your
+						device — showing your history, calculating analytics, generating PDF exports, and suggesting
+						nutrition
+						targets. We never see or process this data ourselves.</li>
+					<li><strong>Anonymous analytics events</strong> (via PostHog) are used in aggregate to understand
+						feature
+						usage and guide product decisions.</li>
+					<li><strong>Crash and error data</strong> (via Sentry) is used to identify and fix bugs.</li>
+				</ul>
+			</section>
+
+			<section class="policy-section" id="data-sharing">
+				<h2><span class="section-num" aria-hidden="true">6</span>Data sharing &amp; third parties</h2>
+				<p>We do not sell, rent, or trade your data. Since your fitness data never leaves your device, there is
+					nothing
+					for us to share in the first place.</p>
+				<p>The only data that leaves your device is the anonymous analytics and crash-report data described in
+					Section
+					3, which is sent directly to:</p>
+				<ul>
+					<li><strong>PostHog</strong> — product analytics platform</li>
+					<li><strong>Sentry</strong> — crash and error monitoring platform</li>
+				</ul>
+				<p>These providers process data on our behalf under their own respective privacy and security practices.
+					We do
+					not use any other advertising, tracking, or data-broker services.</p>
+
+				<h3>PDF exports and the native share sheet</h3>
+				<p>Erfa3 can generate a PDF export of your exercise stats on your device. If you choose to share it,
+					this uses
+					your device's native share sheet — the choice of where that file goes (e.g. messaging apps, email,
+					cloud
+					drive) is entirely yours, and Erfa3 does not control or see what happens to it after you share it.
+				</p>
+			</section>
+
+			<section class="policy-section" id="data-retention">
+				<h2><span class="section-num" aria-hidden="true">7</span>Data retention &amp; deletion</h2>
+				<p>Because your fitness data is stored only on your device, <strong>you are in full control of
+						it</strong>:</p>
+				<ul>
+					<li>Deleting a feature's data from within the app (e.g. resetting Workout Tracking) permanently
+						removes that
+						data. The app requires explicit confirmation before this happens, and this action is
+						<strong>irreversible</strong>.
+					</li>
+					<li>Uninstalling the app removes all locally stored app data from your device (progress media saved
+						to your
+						device's separate photo gallery album may persist in your gallery even after uninstall, since it
+						is stored
+						outside the app's private storage — you can delete it directly from your gallery).</li>
+					<li>Workout session videos are deleted automatically whenever their parent session or set is
+						deleted, and are
+						fully removed when a session is deleted entirely.</li>
+				</ul>
+				<div class="callout warn">
+					<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<path stroke-linecap="round" stroke-linejoin="round"
+							d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+					</svg>
+					<p><strong>Reminder:</strong> because there's no cloud backup, uninstalling the app or deleting a
+						feature's
+						data without exporting first means that data cannot be recovered by us — we don't hold a copy.
+					</p>
+				</div>
+			</section>
+
+			<section class="policy-section" id="data-security">
+				<h2><span class="section-num" aria-hidden="true">8</span>Data security</h2>
+				<p>Your fitness data stays within your device's local storage, protected by your device's own operating
+					system
+					security (e.g. screen lock, disk encryption where enabled by your device). We recommend using a
+					secure lock
+					screen, especially since Erfa3 stores personal health data like weight, measurements, and progress
+					media.</p>
+				<p>Analytics and crash data transmitted to PostHog and Sentry is sent over encrypted connections
+					(HTTPS/TLS).
+				</p>
+			</section>
+
+			<section class="policy-section" id="childrens-privacy">
+				<h2><span class="section-num" aria-hidden="true">9</span>Children's privacy</h2>
+				<p>Erfa3 is intended for anyone able to safely participate in workouts and fitness tracking. We do not
+					knowingly
+					target the app at young children, and features involving health profile data (like TDEE and calorie
+					calculations) are intended for users old enough to safely apply that information to their own
+					training and
+					nutrition. Parents or guardians who believe a child has used the app inappropriately can uninstall
+					it at any
+					time, which removes all locally stored data as described in Section 7.</p>
+			</section>
+
+			<section class="policy-section" id="your-rights">
+				<h2><span class="section-num" aria-hidden="true">10</span>Your rights &amp; choices</h2>
+				<p>Because Erfa3 doesn't have accounts or a server-side copy of your fitness data, most privacy controls
+					are
+					already in your hands, directly in the app or your device settings:</p>
+				<ul>
+					<li><strong>Access &amp; view:</strong> all your data is visible directly within the app at any
+						time.</li>
+					<li><strong>Delete:</strong> reset any individual feature's data from Settings, or uninstall the app
+						to remove
+						everything.</li>
+					<li><strong>Export:</strong> generate a PDF of your exercise stats to keep or share independently.
+					</li>
+					<li><strong>Permissions:</strong> revoke camera, gallery, or notification access anytime from your
+						device
+						settings.</li>
+					<li><strong>Analytics opt-out:</strong> contact us (Section 13) if you'd like guidance on limiting
+						analytics
+						collection on your device.</li>
+				</ul>
+			</section>
+
+			<section class="policy-section" id="future-changes">
+				<h2><span class="section-num" aria-hidden="true">11</span>Future changes to this app</h2>
+				<p>We're considering features for future releases — such as optional cloud backup/sync and user accounts
+					— that
+					are <strong>not part of this version</strong> and are out of scope today. If we ever introduce
+					features that
+					involve transmitting your fitness data off your device, we will update this policy beforehand and
+					clearly
+					communicate what's changing and what choices you'll have, including whether participation is
+					optional.</p>
+			</section>
+
+			<section class="policy-section" id="policy-updates">
+				<h2><span class="section-num" aria-hidden="true">12</span>Changes to this policy</h2>
+				<p>We may update this privacy policy from time to time as the app evolves. If we make material changes,
+					we'll
+					update the "Effective date" at the top of this page and, where appropriate, notify you within the
+					app. We
+					encourage you to review this page periodically.</p>
+			</section>
+
+			<section class="policy-section" id="contact" style="border-bottom:none;">
+				<h2><span class="section-num" aria-hidden="true">13</span>Contact us</h2>
+				<p>If you have any questions about this privacy policy or how Erfa3 handles data, we'd love to hear from
+					you.
+				</p>
+				<div class="contact-card">
+					<p style="color:var(--on-surface); font-weight:600;">Erfa3 Support</p>
+					<p>For privacy questions, data requests, or general feedback:</p>
+					<a class="contact-email" href="mailto:erfa3.app@gmail.com">erfa3.app@gmail.com</a>
+				</div>
+			</section>
+
+			<div style="text-align:center;">
+				<a class="back-to-top" href="#who-we-are">↑ Back to top</a>
+			</div>
+
+		</div>
+	</main>
+
+	<footer>
+		<p>© 2026 Erfa3. All rights reserved.</p>
+		<p>This policy applies to the Erfa3 Android application, version 1.0 and later, unless superseded by a newer
+			version.</p>
+	</footer>
+
+</body>
+
+</html>
